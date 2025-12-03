@@ -1,9 +1,9 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
 name: SparkPing
-version: "1.2.0"
+version: "0.1.0"
 slug: sparkping
 description: SparkPing add-on
-url: "https://github.com/home-assistant/addons-example/tree/main/sparkping"
+url: "https://github.com/hco/ha-sparkping-addon/tree/main/sparkping"
 arch:
   - aarch64
   - amd64
